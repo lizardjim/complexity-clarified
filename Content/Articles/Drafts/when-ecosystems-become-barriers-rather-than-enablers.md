@@ -25,9 +25,9 @@ Perhaps I'm just getting increasingly grumpy as I get older, but I've always fou
 
 Imagine buying a car only to discover that the manufacturer had decided which supermarkets you could drive to. We'd quite rightly consider this ridiculous, yet in the world of technology, we've largely come to accept the equivalent.
 
-Technology companies have long been rather fond of the concept of the *'walled garden'*. In principle, there's nothing particularly wrong with this. A well-designed ecosystem can provide a consistent user experience, simplify integration and offer a degree of security and reliability. Apple have been doing exactly that for years! Indeed I'm writing this on a MacBook because it's offers the integration, functionality and simplicity I look for from technology. Pick it up and it does exactly what you expect of it.
+Technology companies have long been rather fond of the concept of the *'walled garden'*. In principle, there's nothing particularly wrong with this. A well-designed ecosystem can provide a consistent user experience, simplify integration and offer a degree of security and reliability. Apple have been doing exactly that for years! Indeed I'm writing this on a MacBook because it offers the integration, functionality and simplicity I look for from technology. Pick it up and it does exactly what you expect of it.
 
-But I digress... going back to the point: the fundamental problem, of course, is when the walls become more important that the garden.
+But I digress... going back to the point: the fundamental problem, of course, is when the walls become more important than the garden.
 
 For years, Amazon's Fire tablets have operated within their own ecosystem. Despite Fire OS being based on Android, users have been largely confined to Amazon's own app store and Alexa rather than having native access to the considerably larger Google Play Store and Google's own Gemini.
 
@@ -35,7 +35,7 @@ From a commercial perspective, the rationale was understandable. Amazon wasn't s
 
 Whilst this approach gave Amazon greater control over the customer experience, it also placed limitations on the usefulness of its hardware.
 
-Amazon's recent decision to embrace a more conventional Android experience with its new tablets represents an interesting strategic shift. After all, allowing customers to access competing services doesn't necessarily diminish the value of your own (and from an Android and Apple user such as myself I'm now more inclined to buy them).
+Amazon's recent decision to embrace a more conventional Android experience with its new tablets represents an interesting strategic shift. After all, allowing customers to access competing services doesn't necessarily diminish the value of your own (and as someone who uses both Android and Apple devices, I'm now considerably more inclined to buy one).
 
 In fact, making a product more useful might actually encourage more people to buy it. A somewhat radical concept, apparently.
 

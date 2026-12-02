@@ -9,6 +9,8 @@ tags:
   - strategy
 title: When Ecosystems Become Barriers Rather Than Enablers
 ---
+## When Convenience Becomes Constraint
+
 Earlier this week, I hacked a digital photo frame... admittedly, this is unlikely to feature in the next Mission: Impossible film, but I was on a mission of my own: to display my calendar without paying yet another bloody subscription fee.
 
 What should have been a five-minute exercise ended up involving root access, an alternative Android launcher and the installation of Google services. Economically, it was probably a spectacularly poor use of my time (it took up most of my afternoon and early evening)... but from a personal satisfaction perspective, it was an overwhelming success.
@@ -40,3 +42,21 @@ Amazon's recent decision to embrace a more conventional Android experience with 
 In fact, making a product more useful might actually encourage more people to buy it. A somewhat radical concept, apparently.
 
 It raises an important strategic question: are customers remaining within an ecosystem because of the value it provides, or simply because of the barriers that prevent them from doing otherwise?
+
+### The Cost of Control
+
+Anyway... after that long ramble... back to my photo frame. Beneath its rather unassuming exterior and Frameo's relatively simple interface sits an Android operating system capable of considerably more than displaying photographs of my dog.
+
+All I wanted was to synchronise and display my calendars. The subscription cost was around £7 a month, or £84 a year... for something as fundamentally mundane as displaying a calendar, that seemed a little excessive to me.
+
+Now, I'm not inherently opposed to subscription models. Where a company provides ongoing services, cloud infrastructure, content or continued development, there's a perfectly reasonable commercial justification for recurring revenue.
+
+What I find increasingly questionable, however, is the distinction between paying for additional value and paying to remove a limitation.
+
+Having spent several hours modifying the device, I hadn't improved its processing power, increased its memory or added any new hardware. I'd simply enabled it to make use of capabilities it already possessed.
+
+The irony, of course, is that I'm now considerably more impressed with the device than I was when I bought it, albeit largely because I've circumvented some of its original software restrictions.
+
+For me, the cost was an afternoon and a slightly neglected evening. Within organisations, however, the consequences can be considerably more expensive.
+
+> ***When technology gets in the way, people find ways around it. Those workarounds inevitably introduce complexity, often at the expense of the very efficiencies the technology was purchased to deliver.***

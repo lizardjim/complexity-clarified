@@ -11,7 +11,7 @@ title: When Ecosystems Become Barriers Rather Than Enablers
 ---
 Earlier this week, I hacked a digital photo frame... admittedly, this is unlikely to feature in the next Mission: Impossible film, but I was on a mission of my own: to display my calendar without paying yet another bloody subscription fee.
 
-What should have been a five-minute exercise ended up involving root access, an alternative Android launcher and the installation of Google services. Economically, it was probably a spectacularly poor use of my time (it took up most of my afternoon and early evening)... but from a personal satisfaction perspective it was an overwhelming success.
+What should have been a five-minute exercise ended up involving root access, an alternative Android launcher and the installation of Google services. Economically, it was probably a spectacularly poor use of my time (it took up most of my afternoon and early evening)... but from a personal satisfaction perspective, it was an overwhelming success.
 
 Coincidentally, Amazon's recent shift towards a more open Android ecosystem raises a rather interesting question about the relationship between technology, commercial strategy and consumer choice.
 

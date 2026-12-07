@@ -36,11 +36,11 @@ The irony, of course, is that whilst individuals are encouraged to develop a uni
 
 This behaviour is not unique to social media platforms - many organisations find themselves in a remarkably similar position.
 
-Organisations frequently talk about the importance of innovation, creativity and diversity of thought, however, their performance measures, reward structures and leadership practices can actively discourage these very qualities.
+Organisations frequently talk about the importance of innovation, creativity and diversity of thought; however, their performance measures, reward structures and leadership practices can actively discourage these very qualities.
 
 Employees quickly establish which behaviours are rewarded, which opinions are welcomed and how far they can challenge established ways of working without compromising their own position within the organisation.
 
-In much the same way content creators on LinkedIn and Substack, they adapt accordingly.
+In much the same way as content creators on LinkedIn and Substack, they adapt accordingly.
 
 The challenge for leaders is not necessarily to encourage people to think differently, but to create an environment in which thinking differently is genuinely valued.
 
@@ -48,4 +48,5 @@ Before questioning why people aren't being more creative or innovative, perhaps 
 
 After all, we cannot reasonably expect originality from people when conformity is what we consistently reward.
 
-> ****“The despotism of custom is everywhere the standing hindrance to human advancement.” John Stuart Mill, On Liberty (1859)*******
+> ****“The despotism of custom is everywhere the standing hindrance to human advancement.” 
+- John Stuart Mill, On Liberty (1859)*******

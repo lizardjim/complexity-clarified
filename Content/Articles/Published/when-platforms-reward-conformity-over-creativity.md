@@ -48,5 +48,6 @@ Before questioning why people aren't being more creative or innovative, perhaps 
 
 After all, we cannot reasonably expect originality from people when conformity is what we consistently reward.
 
-> ****“The despotism of custom is everywhere the standing hindrance to human advancement.” 
-- John Stuart Mill, On Liberty (1859)*******
+> ***“The despotism of custom is everywhere the standing hindrance to human advancement.”***
+>
+> ***— John Stuart Mill, On Liberty (1859)***

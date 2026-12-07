@@ -20,6 +20,16 @@ Perhaps the more interesting question isn't why people produce this sort of cont
 
 ### The Incentives Behind Conformity
 
+It would be easy to dismiss much of this content as unimaginative, self-serving nonsense, but perhaps the people producing it are simply responding to the environment in which they operate.
 
+When success is measured through likes, comments, followers and impressions, it is hardly surprising that people begin to replicate the behaviours of those who appear to be successful.
+
+I've noticed that over time, certain styles of writing, formats and even subjects become increasingly prevalent. As a result, experimenting with something different becomes a risk, particularly for those who depend on these platforms to generate income or business opportunities.
+
+The emergence of generative AI has arguably accelerated this process; rather than using technology to explore new ideas and perspectives, many people appear to be using it to reproduce established patterns of communication.
+
+The irony, of course, is that whilst individuals are encouraged to develop a unique personal brand, the incentives within these platforms may be encouraging them to become increasingly indistinguishable from one another.
+
+> ***Conformity, in this context, isn't necessarily the consequence of a lack of creativity. It may simply be a rational response to the way success is measured and rewarded.***
 
 ### What Are We Really Rewarding?

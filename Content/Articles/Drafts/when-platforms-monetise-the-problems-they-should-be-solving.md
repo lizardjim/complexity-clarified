@@ -60,12 +60,11 @@ It also presents a rather attractive opportunity for competitors. Imagine the co
 
 There is a certain commercial arrogance in assuming that customers will indefinitely tolerate an increasingly frustrating experience simply because they have few alternatives.
 
-Whilst monetising inconvenience might generate additional revenue in the short term, it also risks eroding customer trust and goodwill. Neither is particularly easy to recover once lost.
+Whilst monetising inconvenience might generate additional revenue in the short term, it also risks eroding customer trust and goodwill - neither of which is particularly easy to recover once lost.
 
 Perhaps businesses should spend less time establishing how much inconvenience their customers are willing to pay to avoid and more time considering why they're inconvenienced in the first place.
 
 The commercial objective should surely be to make a product so valuable that customers want to pay for it, rather than so frustrating that they feel compelled to.
 
-“There is only one valid definition of business purpose: to create a customer.”
-
-— Peter Drucker, The Practice of Management (1954)
+*> ***“There is only one valid definition of business purpose: to create a customer.” 
+- Peter Drucker, The Practice of Management (1954)****

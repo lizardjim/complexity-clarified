@@ -66,5 +66,6 @@ Perhaps businesses should spend less time establishing how much inconvenience th
 
 The commercial objective should surely be to make a product so valuable that customers want to pay for it, rather than so frustrating that they feel compelled to.
 
-> ****“There is only one valid definition of business purpose: to create a customer.” 
-- Peter Drucker, The Practice of Management (1954)****
+> ***“There is only one valid definition of business purpose: to create a customer.”***
+>
+> ***- Peter Drucker, The Practice of Management (1954)***

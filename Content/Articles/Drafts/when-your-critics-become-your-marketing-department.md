@@ -93,4 +93,17 @@ An organisation capable of examining criticism objectively may discover opportun
 
 Occasionally, it may provide some rather effective marketing for the person making the criticism.
 
-Final thoughts
+### Final thoughts
+
+Engagement is not necessarily endorsement, silence is not necessarily indifference and visible popularity is not necessarily influence.
+
+Understanding these distinctions requires organisations to look beyond the reassuring simplicity of their dashboards and consider the wider behavioural consequences of their actions.
+
+The digital world has made attention a valuable commodity - it has also made the distribution of that attention considerably less predictable.
+
+Organisations cannot always control who discusses them, what is said about them or how those discussions develop. They can, however, control how they respond.
+
+> ***Sometimes the most constructive response to criticism is to consider whether it has merit.
+> Otherwise, they may discover that they have become an enthusiastic, entirely unpaid marketing department for the very ideas they intended to dismiss.***
+
+***Different Minds. Better Decisions.***

@@ -46,3 +46,51 @@ This illustrates a wider problem with organisational reliance on visible perform
 A publication with ten public reactions may have influenced hundreds of readers. Another with hundreds of reactions may have influenced almost nobody.
 
 Visibility, attention, influence and endorsement are related concepts, but they are not interchangeable.
+
+### When defensiveness creates amplification
+
+Organisational defensiveness is not a new phenomenon.
+
+Chris Argyris explored how defensive routines develop within organisations to protect individuals and institutions from embarrassment or perceived threats. These routines can become counterproductive when protecting established assumptions takes precedence over examining them.
+
+Digital communication introduces an additional complication... attempts to monitor, dismiss or counter criticism can inadvertently increase its visibility. Beautifully ironic, particularly when the intention is quite the opposite.
+
+Repeatedly visiting a publication, circulating it among colleagues or publicly challenging its arguments may introduce it to audiences that would otherwise never have encountered it.
+
+This does not mean that every critical interaction increases distribution. Recommendation systems are complex, and the relationship between individual behaviour and subsequent reach is rarely straightforward.
+
+Regardless, the potential for unintended amplification exists.
+
+An organisation attempting to minimise the significance of a message may, through its own behaviour, contribute to its significance.
+
+The marketing department might reasonably wonder why it has been paying for advertising...
+
+### The organisational blind spot
+
+The underlying issue is not really technological but it is behavioural.
+
+Organisations frequently evaluate outcomes according to their intentions rather than the consequences of their actions.
+
+A process intended to reduce complexity can introduce additional bureaucracy, a governance mechanism intended to improve accountability can obscure responsibility... a communication intended to reassure employees can create further uncertainty.
+
+In much the same way, an attempt to dismiss criticism can inadvertently amplify it.
+
+In each case, the organisation concentrates on what it believes it is doing rather than examining what its behaviour is actually producing.
+
+Technology makes some of these contradictions more visible but it can also accelerate their consequences.
+
+Digital platforms do not necessarily distinguish between the attention an organisation intended to generate and the attention it generated accidentally.
+
+### Perhaps the criticism deserves consideration
+
+None of this suggests that organisations should ignore criticism to avoid increasing its visibility as that would simply replace one defensive routine with another.
+
+Criticism can provide valuable information about customer experiences, employee perceptions, operational weaknesses and assumptions that have gone unchallenged.
+
+The more productive question is not whether criticism has attracted attention, but whether it contains anything worth understanding.
+
+An organisation capable of examining criticism objectively may discover opportunities for improvement but, equally, an organisation primarily concerned with dismissing it may expend considerable energy without learning anything at all.
+
+Occasionally, it may provide some rather effective marketing for the person making the criticism.
+
+Final thoughts
